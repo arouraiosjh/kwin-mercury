@@ -1,0 +1,19 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Giannis"
+            }
+        ],
+        "Category": "Window Open/Close Animation",
+        "Description": "Windows melt into a mercury bead and drop into the icon when minimized",
+        "Description[el]": "Τα παράθυρα λιώνουν σε σταγόνα υδραργύρου και πέφτουν στο εικονίδιο",
+        "EnabledByDefault": false,
+        "Icon": "color-fill",
+        "License": "GPL-2.0-or-later",
+        "Name": "Mercury",
+        "Name[el]": "Υδράργυρος",
+        "Version": "4.0.0"
+    },
+    "X-KWin-Exclusive-Category": "toplevel-open-close-animation"
+}

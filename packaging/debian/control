@@ -1,0 +1,23 @@
+Source: kwin-effect-mercury
+Section: kde
+Priority: optional
+Maintainer: Giannis <arouraiosjh@users.noreply.github.com>
+Build-Depends: debhelper-compat (= 13),
+               cmake,
+               g++,
+               extra-cmake-modules,
+               qt6-base-dev,
+               libkf6coreaddons-dev,
+               libkf6config-dev,
+               kwin-dev
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+Homepage: https://github.com/arouraiosjh/kwin-mercury
+
+Package: kwin-effect-mercury
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, kwin-wayland | kwin-x11
+Description: Liquid metal minimize effect for KWin
+ A KWin 6 effect that animates a window on minimize: the window sags, melts into
+ a bead of liquid metal and drops into its task manager icon, then plays back in
+ reverse on restore.

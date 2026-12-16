@@ -1,0 +1,28 @@
+# Maintainer: Giannis <arouraiosjh@users.noreply.github.com>
+pkgname=kwin-effect-mercury
+pkgver=4.0.0
+pkgrel=1
+pkgdesc='Liquid metal minimize effect for KWin 6 (KDE Plasma 6)'
+arch=('x86_64' 'aarch64')
+url='https://github.com/arouraiosjh/kwin-mercury'
+license=('GPL-2.0-or-later')
+depends=('kwin' 'qt6-base' 'kcoreaddons' 'kconfig')
+makedepends=('cmake' 'extra-cmake-modules' 'gcc')
+# GitHub's own source archive of the tag, not the release binary tarball.
+source=("$url/archive/refs/tags/v$pkgver/kwin-mercury-$pkgver.tar.gz")
+# Fill this in with `makepkg -g` once the tag is pushed; AUR rejects SKIP.
+sha256sums=('SKIP')
+
+build() {
+    cmake -B build -S "kwin-mercury-$pkgver" \
+        -DCMAKE_BUILD_TYPE=None \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_INSTALL_LIBDIR=lib
+    cmake --build build --parallel
+}
+
+package() {
+    DESTDIR="$pkgdir" cmake --install build
+    install -Dm644 "kwin-mercury-$pkgver/LICENSE" \
+        "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+}
