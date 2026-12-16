@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/eca63850-a34d-406a-8126-bc137da2ce17
+
 # Mercury — a liquid-metal minimize effect for KWin 6
 
 When a window is minimized it melts: the top edge sags, the slab is folded onto a
